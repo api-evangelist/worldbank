@@ -72,7 +72,7 @@ World Bank open data platform providing REST APIs for accessing global developme
 
 Everything profiled for World Bank is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/worldbank/](https://apis.io/providers/worldbank/)** — or go straight to one of the APIs or properties below.
 
-### APIs (11)
+### APIs (15)
 
 - [World Bank Data Catalog API](https://apis.io/apis/worldbank/worldbank-data-catalog/) — Provides information about thousands of development-relevant datasets available through the World Bank Data Catalog. Supports searching, listing, viewing…
 - [World Bank Projects API](https://apis.io/apis/worldbank/worldbank-projects/) — Provides access to World Bank operations data including active, pipeline, and closed projects. Returns project details including financial commitments,…
@@ -85,6 +85,10 @@ Everything profiled for World Bank is published on APIs.io rather than in this r
 - [World Bank Sources API](https://apis.io/apis/worldbank/worldbank-sources-api/) — The Sources API from World Bank — 1 operation(s) for sources.
 - [World Bank Topics API](https://apis.io/apis/worldbank/worldbank-topics-api/) — The Topics API from World Bank — 2 operation(s) for topics.
 - [World Bank](https://apis.io/apis/worldbank/world-bank/) — World Data
+- [World Bank Data API](https://apis.io/apis/worldbank/worldbank-data-api/) — Endpoints to retrieve data.
+- [World Bank Metadata API](https://apis.io/apis/worldbank/worldbank-metadata-api/) — Endpoints to retrieve metadata.
+- [World Bank Other API](https://apis.io/apis/worldbank/worldbank-other-api/) — Endpoints providing other functionalities.
+- [World Bank Search API](https://apis.io/apis/worldbank/worldbank-search-api/) — Endpoints to search Data360.
 
 ### Published properties
 
@@ -94,15 +98,25 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Worldbank Agentic Access](https://apis.io/agentic-access/worldbank/worldbank-agentic-access/)
+- [World Bank Agentic Access](https://apis.io/agentic-access/worldbank/worldbank-agentic-access/)
 
-#### JSON Schema (3)
+#### JSON Schema (13)
 
 The data models the API reads and writes.
 
 - [Country](https://apis.io/schemas/worldbank/country/)
 - [IndicatorValue](https://apis.io/schemas/worldbank/indicator-value/)
 - [PaginationData](https://apis.io/schemas/worldbank/pagination/)
+- [Country](https://apis.io/schemas/worldbank/worldbank-country/)
+- [CountryDetail](https://apis.io/schemas/worldbank/worldbank-country-detail/)
+- [IncomeLevel](https://apis.io/schemas/worldbank/worldbank-income-level/)
+- [Indicator](https://apis.io/schemas/worldbank/worldbank-indicator/)
+- [IndicatorResponse](https://apis.io/schemas/worldbank/worldbank-indicator-response/)
+- [LendingType](https://apis.io/schemas/worldbank/worldbank-lending-type/)
+- [PaginationData](https://apis.io/schemas/worldbank/worldbank-pagination-data/)
+- [Region](https://apis.io/schemas/worldbank/worldbank-region/)
+- [Source](https://apis.io/schemas/worldbank/worldbank-source/)
+- [Topic](https://apis.io/schemas/worldbank/worldbank-topic/)
 
 #### JSON-LD (1)
 
@@ -121,35 +135,36 @@ Postman and Open Collection request collections.
 - [World Bank Indicators Classifications Sources API](https://apis.io/collections/worldbank/open-worldbank-sources-api/)
 - [World Bank Indicators Classifications Topics API](https://apis.io/collections/worldbank/open-worldbank-topics-api/)
 
-#### Governance rules (1)
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [World Bank — jsonschema rules](https://apis.io/rules/worldbank/worldbank-jsonschema-spectral-rules/)
+- [World Bank API Rules](https://apis.io/rules/worldbank/worldbank-rules/)
 
 #### Security (1)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Worldbank Domain Security](https://apis.io/security/worldbank/worldbank-domain-security/)
+- [World Bank Domain Security](https://apis.io/security/worldbank/worldbank-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Worldbank Plans Pricing](https://apis.io/plans/worldbank/worldbank-plans-pricing/)
+- [World Bank Plans Pricing](https://apis.io/plans/worldbank/worldbank-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Worldbank Rate Limits](https://apis.io/rate-limits/worldbank/worldbank-rate-limits/)
+- [World Bank Rate Limits](https://apis.io/rate-limits/worldbank/worldbank-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Worldbank Finops](https://apis.io/finops/worldbank/worldbank-finops/)
+- [World Bank Finops](https://apis.io/finops/worldbank/worldbank-finops/)
 
 ## Where to find this API
 
@@ -162,18 +177,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 27.5** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 27.0** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 51.3 |
+| Contract quality | 55.8 |
 | Contract governance | 9.8 |
-| Operational transparency | 13.2 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 11.9 |
-| Access clarity | 15.8 |
+| Access clarity | 12.8 |
 
-**Agent readiness 17.8** — agent-aware
+**Agent readiness 20.5** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -196,8 +211,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 10.8** — Government & Public Sector
+**Regulatory alignment 4.9** — Government & Public Sector
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/worldbank/](https://apis.io/providers/worldbank/).
 
