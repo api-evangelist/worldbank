@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-World Bank open data platform providing REST APIs for accessing global development data including GDP, poverty indicators, health metrics, education statistics, country profiles, financial data, climate information, and project operations. All data is freely available under Creative Commons Attribution 4.0 licensing with no authentication required for most endpoints.
+World Bank open data platform providing REST APIs for accessing global development data including GDP, poverty indicators, health metrics, education statistics, country profiles, financial data, climate information, and project operations. All data is freely available under Creative Commons Attribution 4.0 licensing with no authentication required for most endpoints. The APIs enable developers, researchers, and policymakers to programmatically retrieve and analyze socioeconomic indicators, track development projects, and integrate reliable statistical data into applications, dashboards, and research workflows worldwide.
 
 **Areas:** Development Data · Global Economics · GDP · Poverty · Health Metrics · Education · Climate · Finance · World Bank · Open Data · Country Data · Indicators
 
@@ -100,7 +100,7 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [World Bank Agentic Access](https://apis.io/agentic-access/worldbank/worldbank-agentic-access/)
 
-#### JSON Schema (13)
+#### JSON Schema (23)
 
 The data models the API reads and writes.
 
@@ -109,14 +109,24 @@ The data models the API reads and writes.
 - [PaginationData](https://apis.io/schemas/worldbank/pagination/)
 - [Country](https://apis.io/schemas/worldbank/worldbank-country/)
 - [CountryDetail](https://apis.io/schemas/worldbank/worldbank-country-detail/)
+- [DataResponse](https://apis.io/schemas/worldbank/worldbank-data-response/)
+- [DimensionDataDetails](https://apis.io/schemas/worldbank/worldbank-dimension-data-details/)
+- [GetEntitiesByCountryTopicTagRequest](https://apis.io/schemas/worldbank/worldbank-get-entities-by-country-topic-tag-request/)
+- [GetEntitiesByIdRequest](https://apis.io/schemas/worldbank/worldbank-get-entities-by-id-request/)
 - [IncomeLevel](https://apis.io/schemas/worldbank/worldbank-income-level/)
 - [Indicator](https://apis.io/schemas/worldbank/worldbank-indicator/)
 - [IndicatorResponse](https://apis.io/schemas/worldbank/worldbank-indicator-response/)
 - [LendingType](https://apis.io/schemas/worldbank/worldbank-lending-type/)
 - [PaginationData](https://apis.io/schemas/worldbank/worldbank-pagination-data/)
+- [PortalDataResponse](https://apis.io/schemas/worldbank/worldbank-portal-data-response/)
 - [Region](https://apis.io/schemas/worldbank/worldbank-region/)
 - [Source](https://apis.io/schemas/worldbank/worldbank-source/)
+- [TemporalDataRequest](https://apis.io/schemas/worldbank/worldbank-temporal-data-request/)
+- [TemporalDataResponse](https://apis.io/schemas/worldbank/worldbank-temporal-data-response/)
 - [Topic](https://apis.io/schemas/worldbank/worldbank-topic/)
+- [VectorSearchResponse](https://apis.io/schemas/worldbank/worldbank-vector-search-response/)
+- [VectorSearchV2Request](https://apis.io/schemas/worldbank/worldbank-vector-search-v2-request/)
+- [VectorSearchWithoutFacetsResponse](https://apis.io/schemas/worldbank/worldbank-vector-search-without-facets-response/)
 
 #### JSON-LD (1)
 
